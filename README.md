@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**Muskan30-S/Muskan30-S** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I'm Muskan 👋
 
-Here are some ideas to get you started:
+Electronics and Telecommunication student at VSSUT, Odisha
+focused on VLSI physical design and semiconductor packaging.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+
+| Area | Tools and topics |
+|---|---|
+| Physical design | Cadence Genus, Cadence Innovus, Synopsys PrimeTime |
+| Custom design | Cadence Virtuoso (schematic, layout) |
+| Digital design | Verilog HDL |
+| Packaging simulation | COMSOL Multiphysics |
+
+### Beyond circuits
+
+I love literary classics and the relics old civilizations left behind.
+Anything unexplained pulls me in, and I enjoy slowly
+making sense of it.
+
+
